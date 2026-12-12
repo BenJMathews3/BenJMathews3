@@ -1,5 +1,3 @@
-## About Me
-
 # Benjamin J Mathews
 
 ## Jobs
