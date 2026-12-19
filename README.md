@@ -14,7 +14,7 @@
 - Communicated the destination of over 5,000 detained individuals within the building, maintaining a record kept by my supervisors. Developed my professionalism through consistent radio communication and detailed post shift reports. Communicated on my radio using coded language that represented movement and shifts within the detention center.
 
 ## Education 
-University of Arizona August, 2023 - June,2027
+University of Arizona August, 2023 - May, 2027
 Bachelor of science, Statistics and Data science Major and Hydrogeology Minor
 
 ## Technical Skills, Certifications and Awards
